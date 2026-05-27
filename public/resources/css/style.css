@@ -1,47 +1,109 @@
 :root {
-  --color-bg: rgba(11, 15, 26, 1);
-  --color-bg-secondary: rgba(17, 24, 39, 1);
-  --color-card: rgba(31, 41, 55, 1);
-
-  --color-primary: rgba(139, 92, 246, 1);
-  --color-secondary: rgba(34, 211, 238, 1);
-  --color-accent: rgba(57, 255, 136, 1);
-  --color-danger: rgba(255, 77, 109, 1);
-
-  --color-text: rgba(249, 250, 251, 1);
-  --color-text-muted: rgba(156, 163, 175, 1);
-
-  --font-title: "Orbitron", sans-serif;
-  --font-text: "Inter", sans-serif;
+    --color-bg: rgba(11, 15, 26, 1);
+    --color-bg-secondary: rgba(17, 24, 39, 1);
+    --color-card: rgba(31, 41, 55, 1);
+    
+    --color-primary: rgba(139, 92, 246, 1);
+    --color-secondary: rgba(34, 211, 238, 1);
+    --color-accent: rgba(57, 255, 136, 1);
+    --color-danger: rgba(255, 77, 109, 1);
+    
+    --color-text: rgba(249, 250, 251, 1);
+    --color-text-muted: rgba(156, 163, 175, 1);
+    
+    --font-title: "Orbitron", sans-serif;
+    --font-text: "Inter", sans-serif;
 }
 
+.textColor{
+    color: var(--color-text);
+}
 
 body {
-  font-family: var(--font-text);
+    font-family: var(--font-text);
+    background-color: var(--color-bg);
 }
 
 h1,
 h2,
 h3,
 .navbarItem {
-  font-family: var(--font-title);
+    font-family: var(--font-title);
 }
 
 .navbar{
     background-color: var(--color-primary);
+    width: 100%;
+    min-height: 80px;
 }
 
 .navbarItem{
-    color: var(--color-secondary);
-    font-size: large;
+    color: var(--color-text);
+    font-family: var(--font-title);
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+    transition: 0.3s;
 }
 
+.navbarItem:hover {
+    color: var(--color-secondary);
+    text-shadow: 
+    0 0 8px rgba(34, 211, 238, 0.8),
+    0 0 18px rgba(34, 211, 238, 0.6);
+}
+
+
 .logoNavbar img {
-  width: 40px;
-  height: 40px;
+    width: 40px;
+    height: 40px;
 }
 
 .btnNavbar{
+    color: var(--color-text);
+    border: 1px solid var(--color-secondary);
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
+    font-weight: bold;
+}
+
+.btnNavbar:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-bg);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.45);
+}
+
+.heroHeader {
+    min-height: 100vh;
+    background:
+    linear-gradient(
+    rgba(11, 15, 26, 0.85),
+    rgba(139, 92, 246, 0.35)
+    ),
+    url("../../media/ChatGPT\ Image\ 27\ mag\ 2026\,\ 16_44_50.png");
+    background-size: cover;
+    background-position: center;
+    color: var(--color-text);
+    padding-top: 80px;
+}
+
+.heroContent h1 {
+    font-family: var(--font-title);
+    color: var(--color-text);
+    text-shadow: 0 0 20px rgba(34, 211, 238, 0.45);
+}
+
+.heroContent p {
+    color: var(--color-text-muted);
+}
+
+.btnHero {
     background-color: var(--color-primary);
-    color: var(--color-secondary);
+    color: var(--color-text);
+    border: 1px solid var(--color-secondary);
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btnHero:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-bg);
 }
