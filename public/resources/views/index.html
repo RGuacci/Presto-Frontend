@@ -14,9 +14,9 @@
     
     <!--FAVICON-->
     
-    <link rel="icon" href="./media/favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="./media/favicon.ico" sizes="any">
-    <link rel="apple-touch-icon" href="./media/favicon-180.png">
+    <link rel="icon" href="../../media/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../../media/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../../media/favicon-180.png">
     
     <!--FONTS-->
     
@@ -29,7 +29,33 @@
     <link rel="stylesheet" href="../../resources/css/style.css">
 </head>
 <body>
-    <h1 class="bg-danger">Hello, world!</h1>
+    
+    <header>
+        <section>
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand logoNavbar" href="#"><img src="../../media/logo-navbar-cyan.svg" alt="Logo sito gaming"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link navbarItem fw-bold" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link navbarItem fw-bold" href="#">Annunci</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Cerca"aria-label="Search">
+                            <button class="btn btnNavbar" type="submit"><i class="fa-solid fa-gamepad"></i>Cerca</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </section>
+    </header>
     
     
     <!--JS Bootstrap-->

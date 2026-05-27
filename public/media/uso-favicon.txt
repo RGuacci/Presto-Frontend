@@ -1,4 +1,0 @@
-<!-- Nel <head> del tuo HTML -->
-<link rel="icon" href="./media/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="./media/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="./media/favicon-180.png">
