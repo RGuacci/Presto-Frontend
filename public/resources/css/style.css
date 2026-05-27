@@ -94,16 +94,9 @@ h3,
     color: var(--color-text-muted);
 }
 
-.btnHero {
-    background-color: var(--color-primary);
-    color: var(--color-text);
-    border: 1px solid var(--color-secondary);
-    padding: 12px 24px;
-    border-radius: 10px;
-    font-weight: bold;
-}
 
-.btnHero:hover {
-    background-color: var(--color-secondary);
-    color: var(--color-bg);
+.mobileIcon{
+    color: var(--color-secondary);
+    transition: 0.4s;
+    cursor: pointer;
 }
