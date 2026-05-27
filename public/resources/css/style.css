@@ -1,0 +1,33 @@
+:root {
+  --color-bg: rgba(11, 15, 26, 1);
+  --color-bg-secondary: rgba(17, 24, 39, 1);
+  --color-card: rgba(31, 41, 55, 1);
+
+  --color-primary: rgba(139, 92, 246, 1);
+  --color-secondary: rgba(34, 211, 238, 1);
+  --color-accent: rgba(57, 255, 136, 1);
+  --color-danger: rgba(255, 77, 109, 1);
+
+  --color-text: rgba(249, 250, 251, 1);
+  --color-text-muted: rgba(156, 163, 175, 1);
+
+  --font-title: "Orbitron", sans-serif;
+  --font-text: "Inter", sans-serif;
+}
+
+
+body {
+  font-family: var(--font-text);
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: var(--font-title);
+}
+
+
+h1{
+    color:green;
+}
