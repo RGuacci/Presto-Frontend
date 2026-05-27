@@ -31,10 +31,22 @@ h3,
     font-family: var(--font-title);
 }
 
-.navbar{
-    background-color: var(--color-primary);
+.navbarCustom{
     width: 100%;
-    min-height: 80px;
+    width: 100%;
+    z-index: 1;
+    background-color: transparent;
+    transition: all 0.8s ease;
+}
+
+
+.navbarScroll {
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+    border-bottom: 1px solid rgba(34, 211, 238, 0.35);
+    width: 100%;
+    background-color: var(--color-primary);
+
 }
 
 .navbarItem{
@@ -43,6 +55,12 @@ h3,
     text-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
     transition: 0.3s;
 }
+
+.navbarScroll .navbarItem {
+    color: var(--color-secondary);
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.7);
+}
+
 
 .navbarItem:hover {
     color: var(--color-secondary);
@@ -55,6 +73,10 @@ h3,
 .logoNavbar img {
     width: 40px;
     height: 40px;
+}
+
+.navbarScroll .logoNavbar img {
+    filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.8));
 }
 
 .btnNavbar{
@@ -99,4 +121,8 @@ h3,
     color: var(--color-secondary);
     transition: 0.4s;
     cursor: pointer;
+}
+
+.div{
+    height: 10000px;
 }
