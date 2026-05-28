@@ -11,60 +11,61 @@ let pToIntersect = document.querySelector('#pToIntersect')
 let confirm = false;
 
 mobileIcon.addEventListener('click',()=>{
-     
-      if(confirm==false){
-    
-        mobileIcon.style.transform='rotate(360deg)';
-        confirm=true;
-      }else{
-        mobileIcon.style.transform='rotate(-360deg)'
-        confirm=false;
-      }
-});
-
-window.addEventListener(`scroll`,()=>{
-    if(window.scrollY>100){
-        mainNavbar.classList.remove('navbarCustom');
-        mainNavbar.classList.add('navbarScroll');
-    }else{
-         mainNavbar.classList.add('navbarCustom');
-         mainNavbar.classList.remove('navbarScroll');
-    }
-});
-
-function createInterval(finalNumber,paragraph) {
-    
-    let counter = 0;
-
-    let interval = setInterval(()=>{
-      if(counter < finalNumber){
-             counter++;
-             paragraph.innerHTML = counter;
-      }else{
-        clearInterval(interval);
-      }
-    },5);
-  }
-
   
+  if(confirm==false){
+    
+    mobileIcon.style.transform='rotate(360deg)';
+    confirm=true;
+  }else{
+    mobileIcon.style.transform='rotate(-360deg)'
+    confirm=false;
+  }
+});
 
+//Evento scroll della navbar
+window.addEventListener(`scroll`,()=>{
+  if(window.scrollY>100){
+    mainNavbar.classList.remove('navbarCustom');
+    mainNavbar.classList.add('navbarScroll');
+  }else{
+    mainNavbar.classList.add('navbarCustom');
+    mainNavbar.classList.remove('navbarScroll');
+  }
+});
+
+//Evento counter della sezione numeri
+function createInterval(finalNumber,paragraph) {
+  
+  let counter = 0;
+  
+  let interval = setInterval(()=>{
+    if(counter < finalNumber){
+      counter++;
+      paragraph.innerHTML = counter;
+    }else{
+      clearInterval(interval);
+    }
+  },5);
+}
+
+//Observer del counter con riferimento il primo p della sezione
 let check = true;
 let observer = new IntersectionObserver(
-
+  
   (entries)=>{
     entries.forEach((entry)=>{
       
       if(entry.isIntersecting && check==true){
-
-         createInterval(800,firstSpan);
-         createInterval(1000,secondSpan);
-         createInterval(600,thirdSpan);
-         check=false;
-
+        
+        createInterval(800,firstSpan);
+        createInterval(1000,secondSpan);
+        createInterval(600,thirdSpan);
+        check=false;
+        
       }
-
+      
     }
- )}
+  )}
 )
 
 observer.observe(pToIntersect);
