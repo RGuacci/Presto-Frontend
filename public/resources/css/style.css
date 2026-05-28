@@ -19,9 +19,20 @@
     color: var(--color-text);
 }
 
+.textColorSec{
+    color: var(--color-primary);
+}
+
+.bgColor{
+    background-color: var(--color-bg-secondary);
+}
+
+.bgSec{
+    background-color: var(--color-primary);
+}
+
 body {
     font-family: var(--font-text);
-    background-color: var(--color-bg);
 }
 
 h1,
@@ -46,7 +57,8 @@ h3,
     border-bottom: 1px solid rgba(34, 211, 238, 0.35);
     width: 100%;
     background-color: var(--color-primary);
-
+    z-index: 1;
+    
 }
 
 .navbarItem{
@@ -137,4 +149,13 @@ h3,
     filter: 
     drop-shadow(0 0 18px rgba(139, 92, 246, 0.8))
     drop-shadow(0 0 28px rgba(34, 211, 238, 0.35));
+}
+
+
+.footerCustom{
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+    border-top: 1px solid rgba(34, 211, 238, 0.35);
+    background-color: var(--color-primary);
+    
 }
