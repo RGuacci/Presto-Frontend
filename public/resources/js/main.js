@@ -5,7 +5,9 @@ let mainNavbar = document.querySelector('#mainNavbar');
 let firstSpan = document.querySelector('#firstSpan');
 let secondSpan = document.querySelector('#secondSpan');
 let thirdSpan = document.querySelector('#thirdSpan');
-let pToIntersect = document.querySelector('#pToIntersect')
+let pToIntersect = document.querySelector('#pToIntersect');
+let columns = document.querySelectorAll('.colCustom');
+let icons = document.querySelectorAll('.iconsCustom');
 
 //Evento icona navbar
 let confirm = false;
@@ -69,3 +71,31 @@ let observer = new IntersectionObserver(
 )
 
 observer.observe(pToIntersect);
+
+//Evento minicards
+
+columns.forEach((colonna, i) => {
+  let checkColumns = true;
+
+  colonna.addEventListener('mouseenter', () => {
+    if (checkColumns == true) {
+      icons[i].classList.remove('iconsCustom');
+      icons[i].classList.add('iconsWhite');
+    } else {
+      icons[i].classList.remove('iconsWhiteEffect');
+      icons[i].classList.add('iconsWhite');
+    }
+  });
+
+  colonna.addEventListener('mouseleave', () => {
+    if (checkColumns == true) {
+      icons[i].classList.remove('iconsWhite');
+      icons[i].classList.add('iconsWhiteEffect');
+      checkColumns = false;
+    } else {
+      icons[i].classList.remove('iconsWhite');
+      icons[i].classList.add('iconsCustom');
+      checkColumns = true;
+    }
+  });
+});
