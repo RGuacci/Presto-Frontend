@@ -1,19 +1,35 @@
 :root {
     --color-bg: rgba(11, 15, 26, 1);
     --color-bg-secondary: rgba(17, 24, 39, 1);
-    --color-card: rgba(31, 41, 55, 1);
-    
     --color-primary: rgba(139, 92, 246, 1);
     --color-secondary: rgba(34, 211, 238, 1);
-    --color-accent: rgba(57, 255, 136, 1);
-    --color-danger: rgba(255, 77, 109, 1);
-    
     --color-text: rgba(249, 250, 251, 1);
-    --color-text-muted: rgba(156, 163, 175, 1);
-    
     --font-title: "Orbitron", sans-serif;
     --font-text: "Inter", sans-serif;
 }
+
+
+*{
+    box-sizing: border-box;
+}
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-text);
+    margin: 0;
+}
+
+body.lightMode{
+    --color-bg: rgb(232, 236, 255);
+    --color-bg-secondary: rgba(225, 232, 255,1);
+    --color-primary: rgba(139, 92, 246, 1);
+    --color-secondary: rgba(30, 200, 230, 1);
+    --color-text: rgb(249, 250, 251, 1);
+}
+
 
 .textColor{
     color: var(--color-text);
@@ -31,16 +47,14 @@
     background-color: var(--color-primary);
 }
 
-body {
-    font-family: var(--font-text);
-}
-
 h1,
 h2,
 h3,
 .navbarItem {
     font-family: var(--font-title);
 }
+
+/* navbar */
 
 .navbarCustom{
     width: 100%;
@@ -95,9 +109,8 @@ h3,
 
 .btnNavbar{
     color: var(--color-text);
-    border: 1px solid var(--color-secondary);
-    text-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
-    font-weight: bold;
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+    transition: 0.3s;
 }
 
 .btnNavbar:hover {
@@ -105,6 +118,14 @@ h3,
     color: var(--color-bg-secondary);
     box-shadow: 0 0 18px rgba(34, 211, 238, 0.45);
 }
+
+.buttonIcon{
+    color: var(--color-secondary);
+}
+
+
+
+/* header */
 
 .heroHeader {
     min-height: 100vh;
@@ -144,6 +165,13 @@ h3,
     margin-top: 10px;
 }
 
+.subTitleLightMode{
+    color: var(--color-text);
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
 .characterImg {
     max-width: 620px;
     width: 100%;
@@ -161,14 +189,13 @@ h3,
     
 }
 
+/* mini section cards */
+
 .colCustom{
     background-color: var(--color-primary);
     margin-bottom: 2rem;
     border:1px solid var(--color-secondary);
     border-radius: 5px;
-    /* filter: */
-    /* drop-shadow(0 0 18px rgba(139, 92, 246, 0.8))
-    drop-shadow(0 0 28px rgba(34, 211, 238, 0.35)); */
 }
 
 .iconsCustom {

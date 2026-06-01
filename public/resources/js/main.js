@@ -8,6 +8,8 @@ let thirdSpan = document.querySelector('#thirdSpan');
 let pToIntersect = document.querySelector('#pToIntersect');
 let columns = document.querySelectorAll('.colCustom');
 let icons = document.querySelectorAll('.iconsCustom');
+let buttonMoon = document.querySelector('#buttonMoon');
+let iconTheme = buttonMoon.querySelector('i');
 
 //Evento icona navbar
 let confirm = false;
@@ -25,16 +27,13 @@ mobileIcon.addEventListener('click',()=>{
 });
 
 //Evento scroll della navbar
-window.addEventListener(`scroll`,()=>{
-  if(window.scrollY>100){
-    mainNavbar.classList.remove('navbarCustom');
-    mainNavbar.classList.add('navbarScroll');
-  }else{
-    mainNavbar.classList.add('navbarCustom');
-    mainNavbar.classList.remove('navbarScroll');
-  }
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 100) {
+      mainNavbar.classList.add("navbarScroll");
+    } else {
+      mainNavbar.classList.remove("navbarScroll");
+    }
 });
-
 //Evento counter della sezione numeri
 function createInterval(finalNumber,paragraph) {
   
@@ -98,4 +97,29 @@ columns.forEach((colonna, i) => {
       checkColumns = true;
     }
   });
+});
+
+//Light Mode
+
+if (localStorage.getItem('theme') == 'light') {
+    document.body.classList.add('lightMode');
+
+    iconTheme.classList.remove('fa-moon');
+    iconTheme.classList.add('fa-sun');
+}
+
+buttonMoon.addEventListener('click', () => {
+    document.body.classList.toggle('lightMode');
+
+    if (document.body.classList.contains('lightMode')) {
+        localStorage.setItem('theme', 'light');
+
+        iconTheme.classList.remove('fa-moon');
+        iconTheme.classList.add('fa-sun');
+    } else {
+        localStorage.setItem('theme', 'dark');
+
+        iconTheme.classList.remove('fa-sun');
+        iconTheme.classList.add('fa-moon');
+    }
 });
