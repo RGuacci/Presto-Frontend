@@ -1,11 +1,11 @@
 :root {
-    --color-bg: rgba(11, 15, 26, 1);
-    --color-bg-secondary: rgba(17, 24, 39, 1);
+    --color-bg: rgba(17, 24, 39, 1);
     --color-primary: rgba(139, 92, 246, 1);
     --color-secondary: rgba(34, 211, 238, 1);
     --color-text: rgba(249, 250, 251, 1);
-    --font-title: "Orbitron", sans-serif;
-    --font-text: "Inter", sans-serif;
+    --color-text-secondary:rgba(230,230,250,1)
+    /* --font-title: "Orbitron", sans-serif;
+    --font-text: "Inter", sans-serif; */
 }
 
 
@@ -15,19 +15,24 @@
 html,
 body {
     overflow-x: hidden;
+    margin: 0;
+    font-family:  "Inter","sans-serif" ;
+   
 }
 
-body {
-    font-family: var(--font-text);
-    margin: 0;
-}
+
+h1,h2,h3,h4,h5,h6{
+    font-family:  "Orbitron", sans-serif;
+    font-weight: bold;
+} 
+
 
 body.lightMode{
     --color-bg: rgb(232, 236, 255);
-    --color-bg-secondary: rgba(225, 232, 255,1);
     --color-primary: rgba(139, 92, 246, 1);
-    --color-secondary: rgba(30, 200, 230, 1);
-    --color-text: rgb(249, 250, 251, 1);
+    --color-secondary:rgba(34, 211, 238, 1);
+    --color-text:rgba(30, 200, 230, 1);
+    --color-text-secondary:rgba(230,230,250,1);
 }
 
 
@@ -36,11 +41,11 @@ body.lightMode{
 }
 
 .textColorSec{
-    color: var(--color-primary);
+    color: var(--color-text-secondary);
 }
 
 .bgColor{
-    background-color: var(--color-bg-secondary);
+    background-color: var(--color-bg);
 }
 
 .bgSec{
@@ -159,7 +164,6 @@ h3,
 }
 
 .subTitle{
-    color: var(--color-text);
     text-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
     font-weight: bold;
     margin-top: 10px;
