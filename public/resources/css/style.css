@@ -217,3 +217,11 @@ h3,
   text-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
   transition: 0.3s ease;
 }
+
+/* 
+Parte degli annunci  */
+
+.cardCustom{
+  width: 100%;
+  max-width: 260px;
+}
