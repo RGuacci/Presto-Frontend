@@ -1,0 +1,254 @@
+[
+    {
+        "id": 1,
+        "name": "PlayStation 5 Slim",
+        "category": "Console",
+        "price": "449.99",
+        "image": "https://picsum.photos/seed/playstation-5-slim/400/300"
+    },
+    {
+        "id": 2,
+        "name": "Xbox Series X",
+        "category": "Console",
+        "price": "499.99",
+        "image": "https://picsum.photos/seed/xbox-series-x/400/300"
+    },
+    {
+        "id": 3,
+        "name": "Nintendo Switch OLED",
+        "category": "Console",
+        "price": "329.99",
+        "image": "https://picsum.photos/seed/nintendo-switch-oled/400/300"
+    },
+    {
+        "id": 4,
+        "name": "Steam Deck OLED 512GB",
+        "category": "Console",
+        "price": "569.00",
+        "image": "https://picsum.photos/seed/steam-deck-oled-512gb/400/300"
+    },
+    {
+        "id": 5,
+        "name": "Controller DualSense Bianco",
+        "category": "Accessori",
+        "price": "69.99",
+        "image": "https://picsum.photos/seed/controller-dualsense-bianco/400/300"
+    },
+    {
+        "id": 6,
+        "name": "Controller Xbox Wireless Nero",
+        "category": "Accessori",
+        "price": "59.99",
+        "image": "https://picsum.photos/seed/controller-xbox-wireless-nero/400/300"
+    },
+    {
+        "id": 7,
+        "name": "Base di ricarica DualSense",
+        "category": "Accessori",
+        "price": "29.99",
+        "image": "https://picsum.photos/seed/base-di-ricarica-dualsense/400/300"
+    },
+    {
+        "id": 8,
+        "name": "Cavo HDMI 2.1 2 metri",
+        "category": "Accessori",
+        "price": "14.99",
+        "image": "https://picsum.photos/seed/cavo-hdmi-2-1-2-metri/400/300"
+    },
+    {
+        "id": 9,
+        "name": "Cuffie Gaming HyperX Cloud II",
+        "category": "Audio",
+        "price": "89.99",
+        "image": "https://picsum.photos/seed/cuffie-gaming-hyperx-cloud-ii/400/300"
+    },
+    {
+        "id": 10,
+        "name": "Cuffie Wireless Logitech G Pro X",
+        "category": "Audio",
+        "price": "179.99",
+        "image": "https://picsum.photos/seed/cuffie-wireless-logitech-g-pro-x/400/300"
+    },
+    {
+        "id": 11,
+        "name": "Microfono USB per Streaming",
+        "category": "Audio",
+        "price": "79.99",
+        "image": "https://picsum.photos/seed/microfono-usb-per-streaming/400/300"
+    },
+    {
+        "id": 12,
+        "name": "Soundbar Gaming RGB",
+        "category": "Audio",
+        "price": "64.99",
+        "image": "https://picsum.photos/seed/soundbar-gaming-rgb/400/300"
+    },
+    {
+        "id": 13,
+        "name": "Tastiera Meccanica RGB",
+        "category": "Periferiche",
+        "price": "74.99",
+        "image": "https://picsum.photos/seed/tastiera-meccanica-rgb/400/300"
+    },
+    {
+        "id": 14,
+        "name": "Mouse Gaming 12000 DPI",
+        "category": "Periferiche",
+        "price": "39.99",
+        "image": "https://picsum.photos/seed/mouse-gaming-12000-dpi/400/300"
+    },
+    {
+        "id": 15,
+        "name": "Mousepad XXL RGB",
+        "category": "Periferiche",
+        "price": "24.99",
+        "image": "https://picsum.photos/seed/mousepad-xxl-rgb/400/300"
+    },
+    {
+        "id": 16,
+        "name": "Webcam Full HD 1080p",
+        "category": "Periferiche",
+        "price": "49.99",
+        "image": "https://picsum.photos/seed/webcam-full-hd-1080p/400/300"
+    },
+    {
+        "id": 17,
+        "name": "Monitor Gaming 27 pollici 2K 165Hz",
+        "category": "Monitor",
+        "price": "279.99",
+        "image": "https://picsum.photos/seed/monitor-gaming-27-pollici-2k-165hz/400/300"
+    },
+    {
+        "id": 18,
+        "name": "Monitor Curvo 32 pollici 144Hz",
+        "category": "Monitor",
+        "price": "349.99",
+        "image": "https://picsum.photos/seed/monitor-curvo-32-pollici-144hz/400/300"
+    },
+    {
+        "id": 19,
+        "name": "Braccio Monitor Regolabile",
+        "category": "Monitor",
+        "price": "44.99",
+        "image": "https://picsum.photos/seed/braccio-monitor-regolabile/400/300"
+    },
+    {
+        "id": 20,
+        "name": "Supporto Doppio Monitor",
+        "category": "Monitor",
+        "price": "69.99",
+        "image": "https://picsum.photos/seed/supporto-doppio-monitor/400/300"
+    },
+    {
+        "id": 21,
+        "name": "Sedia Gaming Ergonomica",
+        "category": "Postazione",
+        "price": "189.99",
+        "image": "https://picsum.photos/seed/sedia-gaming-ergonomica/400/300"
+    },
+    {
+        "id": 22,
+        "name": "Scrivania Gaming RGB",
+        "category": "Postazione",
+        "price": "219.99",
+        "image": "https://picsum.photos/seed/scrivania-gaming-rgb/400/300"
+    },
+    {
+        "id": 23,
+        "name": "Striscia LED RGB Smart",
+        "category": "Postazione",
+        "price": "19.99",
+        "image": "https://picsum.photos/seed/striscia-led-rgb-smart/400/300"
+    },
+    {
+        "id": 24,
+        "name": "Supporto Cuffie RGB",
+        "category": "Postazione",
+        "price": "27.99",
+        "image": "https://picsum.photos/seed/supporto-cuffie-rgb/400/300"
+    },
+    {
+        "id": 25,
+        "name": "SSD NVMe 1TB",
+        "category": "Componenti PC",
+        "price": "89.99",
+        "image": "https://picsum.photos/seed/ssd-nvme-1tb/400/300"
+    },
+    {
+        "id": 26,
+        "name": "RAM DDR5 32GB RGB",
+        "category": "Componenti PC",
+        "price": "119.99",
+        "image": "https://picsum.photos/seed/ram-ddr5-32gb-rgb/400/300"
+    },
+    {
+        "id": 27,
+        "name": "Alimentatore 750W Gold",
+        "category": "Componenti PC",
+        "price": "99.99",
+        "image": "https://picsum.photos/seed/alimentatore-750w-gold/400/300"
+    },
+    {
+        "id": 28,
+        "name": "Case Gaming Mid Tower",
+        "category": "Componenti PC",
+        "price": "84.99",
+        "image": "https://picsum.photos/seed/case-gaming-mid-tower/400/300"
+    },
+    {
+        "id": 29,
+        "name": "Elden Ring Shadow of the Erdtree",
+        "category": "Videogiochi",
+        "price": "39.99",
+        "image": "https://picsum.photos/seed/elden-ring-shadow-of-the-erdtree/400/300"
+    },
+    {
+        "id": 30,
+        "name": "Cyberpunk 2077 Ultimate Edition",
+        "category": "Videogiochi",
+        "price": "59.99",
+        "image": "https://picsum.photos/seed/cyberpunk-2077-ultimate-edition/400/300"
+    },
+    {
+        "id": 31,
+        "name": "Baldur's Gate 3",
+        "category": "Videogiochi",
+        "price": "59.99",
+        "image": "https://picsum.photos/seed/baldur-s-gate-3/400/300"
+    },
+    {
+        "id": 32,
+        "name": "Helldivers 2",
+        "category": "Videogiochi",
+        "price": "39.99",
+        "image": "https://picsum.photos/seed/helldivers-2/400/300"
+    },
+    {
+        "id": 33,
+        "name": "Gift Card PlayStation Store 50€",
+        "category": "Gift Card",
+        "price": "50.00",
+        "image": "https://picsum.photos/seed/gift-card-playstation-store-50/400/300"
+    },
+    {
+        "id": 34,
+        "name": "Gift Card Xbox 25€",
+        "category": "Gift Card",
+        "price": "25.00",
+        "image": "https://picsum.photos/seed/gift-card-xbox-25/400/300"
+    },
+    {
+        "id": 35,
+        "name": "Abbonamento Game Pass 3 Mesi",
+        "category": "Gift Card",
+        "price": "29.99",
+        "image": "https://picsum.photos/seed/abbonamento-game-pass-3-mesi/400/300"
+    },
+    {
+        "id": 36,
+        "name": "Gift Card Steam 20€",
+        "category": "Gift Card",
+        "price": "20.00",
+        "image": "https://picsum.photos/seed/gift-card-steam-20/400/300"
+    }
+]

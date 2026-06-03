@@ -78,19 +78,23 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-                                    <p class="h5">Giochi</p>
+                                    <p class="h5">Categoria</p>
                                 </button>
                             </h2>
                             <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                                <div class="accordion-body">
-                                    
+                                <div id="categoryWrapper" class="accordion-body">
+
+                                    <input class="form-check-input" type="radio" name="categoryFilter" id="All" checked>
+
+                                    <label class="form-check-label" for="All">Tutte le Categorie</label>
+
                                 </div>
                             </div>
                         </div>
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-                                    <p class="h5">Accessori</p>
+                                    <p class="h5">Prezzo</p>
                                 </button>
                             </h2>
                             <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
@@ -102,7 +106,7 @@
                         <div class="accordion-item">
                             <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-                                    <p class="h5">Cards</p> 
+                                    <p class="h5">Parola</p> 
                                 </button>
                             </h2>
                             <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
@@ -117,19 +121,18 @@
                 
                 <div class="col-12 col-md-8">
                     
-                    <div class="row g-4 justify-content-center justify-content-md-start">
+                    <div id="cardsWrapper" class="row g-4 justify-content-center justify-content-md-start">
                         
                         <div class="col-8 col-md-3 d-flex justify-content-center" data-aos="fade-down">
-                            <div class="card cardCustom">
+                            <!-- <div class="card cardCustom">
                                 <img src="https://picsum.photos/200" class="card-img-top img-fluid rounded" alt="Immagine random">
                                 <div class="card-body">
-                                    <h5 class="card-title">Nome Articolo</h5>
+                                    <h5 class="card-title">Nome articolo</h5>
                                     <p class="card-title">Prezzo <span class="fw-bold">$</span></p>
                                     <p class="card-title">categoria</p>
-                                    <!-- <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                    <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                                   
                                 </div>
-                             </div>
+                             </div> -->
                      </div>
 
                      
