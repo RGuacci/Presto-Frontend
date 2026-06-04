@@ -230,3 +230,71 @@ Parte degli annunci  */
   max-width: 260px;
 }
 
+/* Input range custom */
+
+#priceInput {
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Barra */
+#priceInput::-webkit-slider-runnable-track {
+  height: 8px;
+  background: var(--color-primary);
+  border-radius: 20px;
+}
+
+/* Pallino */
+#priceInput::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: var(--color-secondary);
+  border: 1px solid var(--color-primary);
+  border-radius: 50%;
+  margin-top: -6px;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.8);
+}
+/* 
+ Firefox 
+#priceInput::-moz-range-track {
+  height: 8px;
+  background: var(--color-bg-secondary);
+  border-radius: 20px;
+}
+
+#priceInput::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  border: none;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.8);
+}  */
+
+
+/* Input text custom */
+
+.inputCustom {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.25);
+  transition: 0.3s ease;
+}
+
+.inputCustom::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.inputCustom:focus {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.6);
+  outline: none;
+}
