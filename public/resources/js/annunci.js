@@ -134,7 +134,7 @@ fetch("/public/data/annunci_gaming_img.json")
     }
 
     function filterByCategory(categoria) {
-      if (categoria != 'All') {
+      if (categoria != 'all') {
         let filtered = data.filter((annuncio) => annuncio.category == categoria);
         showCards(filtered);
       } else {
@@ -152,5 +152,33 @@ fetch("/public/data/annunci_gaming_img.json")
         filterByCategory(checkInput.value);
       });
     });
+     
+   let priceInput = document.querySelector('#priceInput');
+   let incrementNumber = document.querySelector('#incrementNumber');
+   
+    function setInputPrice(){
+      let prices = data.map((annuncio)=>Number(annuncio.price));
 
+      let maxPrice = (Math.max(...prices));
+      priceInput.max = (Math.ceil(maxPrice));
+      priceInput.value = (Math.ceil(maxPrice));
+      incrementNumber.innerHTML = (Math.ceil(maxPrice));
+
+    }
+
+    setInputPrice();
+
+    function filterByPrice(prezzo){
+     let filtered = data.filter((annuncio)=>Number(annuncio.price <= prezzo));
+     showCards(filtered);
+     
+    }
+    
+    priceInput.addEventListener('input',()=>{
+      filterByPrice(Number(priceInput.value));
+      incrementNumber.innerHTML=Number(priceInput.value);
+    })
+
+    
+  
   });

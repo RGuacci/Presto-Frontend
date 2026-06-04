@@ -36,6 +36,10 @@ body.lightMode{
 }
 
 
+.elementsColor{
+    color: var(--color-primary);
+}
+
 .textColor{
     color: var(--color-text);
 }
@@ -225,3 +229,4 @@ Parte degli annunci  */
   width: 100%;
   max-width: 260px;
 }
+
