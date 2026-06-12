@@ -295,6 +295,6 @@ Parte degli annunci  */
   background-color: var(--color-bg-secondary);
   color: var(--color-secondary);
   border-color: var(--color-secondary);
-  box-shadow: 0 0 15px rgba(34, 211, 238, 0.6);
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.6);
   outline: none;
 }
