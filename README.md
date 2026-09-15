@@ -1,21 +1,68 @@
-
 # Presto Frontend
 
-Frontend application developed as part of the Aulab Hackademy course.
+Frontend web application for a gaming e-commerce platform, developed during the Aulab Hackademy course.
 
 ## About the Project
 
-Presto is a web application developed to provide a platform for managing and browsing articles.
+Presto is a responsive gaming product catalog focused on videogames, consoles, accessories, PC components and other gaming products.
 
-This repository contains the frontend implementation of the project, developed using modern web development technologies.
+The project uses JSON data to dynamically generate the product catalog and provides an interactive filtering system that allows users to filter products by category, maximum price and product name.
+
+The interface also includes a Dark/Light Mode with theme persistence through `localStorage`.
+
+## Features
+
+- Responsive layout
+- Dynamic product cards generated from JSON data
+- Product filtering by category
+- Product filtering by maximum price
+- Product search by name
+- Combined filters
+- Dynamic category generation
+- Price sorting
+- Dark/Light Mode
+- Theme persistence using `localStorage`
+- Responsive navigation bar
+- Interactive DOM manipulation
 
 ## Technologies
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- Bootstrap
+- Bootstrap 5
+- JSON
+- LocalStorage
+- Font Awesome
+- Google Fonts
 
-## Project
+## Screenshots
 
-This project was developed during my web development training at Aulab Hackademy and represents one of the practical projects completed during the course.
+### Home
+
+![Presto Home](...)
+
+### Product Catalog
+
+![Presto Catalog](...)
+
+### Product Search
+
+![Presto Search](...)
+
+## Project Structure
+
+```text
+presto1_Raffaele_Guacci/
+├── public/
+│   ├── data/
+│   ├── media/
+│   └── resources/
+│       ├── css/
+│       │   └── style.css
+│       ├── js/
+│       │   ├── annunci.js
+│       │   └── main.js
+│       └── views/
+│           ├── index.html
+│           └── annunci.html
