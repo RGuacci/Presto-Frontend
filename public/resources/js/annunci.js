@@ -1,28 +1,26 @@
 // Catture
 
-let mobileIcon= document.querySelector('.mobileIcon');
-let mainNavbar = document.querySelector('#mainNavbar');
-let firstSpan = document.querySelector('#firstSpan');
-let secondSpan = document.querySelector('#secondSpan');
-let thirdSpan = document.querySelector('#thirdSpan');
-let pToIntersect = document.querySelector('#pToIntersect');
-let columns = document.querySelectorAll('.colCustom');
-let icons = document.querySelectorAll('.iconsCustom');
-let buttonMoon = document.querySelector('#buttonMoon');
-let iconTheme = buttonMoon.querySelector('i');
+let mobileIcon = document.querySelector(".mobileIcon");
+let mainNavbar = document.querySelector("#mainNavbar");
+let firstSpan = document.querySelector("#firstSpan");
+let secondSpan = document.querySelector("#secondSpan");
+let thirdSpan = document.querySelector("#thirdSpan");
+let pToIntersect = document.querySelector("#pToIntersect");
+let columns = document.querySelectorAll(".colCustom");
+let icons = document.querySelectorAll(".iconsCustom");
+let buttonMoon = document.querySelector("#buttonMoon");
+let iconTheme = buttonMoon.querySelector("i");
 
 //Evento icona navbar
 let confirm = false;
 
-mobileIcon.addEventListener('click',()=>{
-  
-  if(confirm==false){
-    
-    mobileIcon.style.transform='rotate(360deg)';
-    confirm=true;
-  }else{
-    mobileIcon.style.transform='rotate(-360deg)'
-    confirm=false;
+mobileIcon.addEventListener("click", () => {
+  if (confirm == false) {
+    mobileIcon.style.transform = "rotate(360deg)";
+    confirm = true;
+  } else {
+    mobileIcon.style.transform = "rotate(-360deg)";
+    confirm = false;
   }
 });
 
@@ -35,44 +33,41 @@ window.addEventListener("scroll", () => {
   }
 });
 
-
 //Light Mode
 
-if (localStorage.getItem('theme') == 'light') {
-  document.body.classList.add('lightMode');
-  
-  iconTheme.classList.remove('fa-moon');
-  iconTheme.classList.add('fa-sun');
+if (localStorage.getItem("theme") == "light") {
+  document.body.classList.add("lightMode");
+
+  iconTheme.classList.remove("fa-moon");
+  iconTheme.classList.add("fa-sun");
 }
 
-buttonMoon.addEventListener('click', () => {
-  document.body.classList.toggle('lightMode');
-  
-  if (document.body.classList.contains('lightMode')) {
-    localStorage.setItem('theme', 'light');
-    
-    iconTheme.classList.remove('fa-moon');
-    iconTheme.classList.add('fa-sun');
+buttonMoon.addEventListener("click", () => {
+  document.body.classList.toggle("lightMode");
+
+  if (document.body.classList.contains("lightMode")) {
+    localStorage.setItem("theme", "light");
+
+    iconTheme.classList.remove("fa-moon");
+    iconTheme.classList.add("fa-sun");
   } else {
-    localStorage.setItem('theme', 'dark');
-    
-    iconTheme.classList.remove('fa-sun');
-    iconTheme.classList.add('fa-moon');
+    localStorage.setItem("theme", "dark");
+
+    iconTheme.classList.remove("fa-sun");
+    iconTheme.classList.add("fa-moon");
   }
 });
 // JSON E Filtri
 fetch("/public/data/annunci_gaming_img.json")
   .then((response) => response.json())
   .then((data) => {
+    let categoryWrapper = document.querySelector("#categoryWrapper");
+    let cardsWrapper = document.querySelector("#cardsWrapper");
 
-    let categoryWrapper = document.querySelector('#categoryWrapper');
-    let cardsWrapper = document.querySelector('#cardsWrapper');
+    let priceInput = document.querySelector("#priceInput");
+    let incrementNumber = document.querySelector("#incrementNumber");
 
-    let priceInput = document.querySelector('#priceInput');
-    let incrementNumber = document.querySelector('#incrementNumber');
-
-    let wordInput = document.querySelector('#wordInput');
-
+    let wordInput = document.querySelector("#wordInput");
 
     // CREO LE CATEGORIE
     function setCategoryFilter() {
@@ -86,19 +81,19 @@ fetch("/public/data/annunci_gaming_img.json")
       });
 
       uniqueCategories.forEach((categoria) => {
-        let div = document.createElement('div');
-        div.classList.add('form-check');
+        let div = document.createElement("div");
+        div.classList.add("form-check");
 
         div.innerHTML = `
           <input 
             class="form-check-input" 
             type="radio" 
             name="categoryFilter" 
-            id="${categoria.replaceAll(' ', '-')}" 
+            id="${categoria.replaceAll(" ", "-")}"
             value="${categoria}"
           >
 
-          <label class="form-check-label" for="${categoria.replaceAll(' ', '-')}">
+          <label class="form-check-label" for="${categoria.replaceAll(" ", "-")}">
             ${categoria}
           </label>
         `;
@@ -107,25 +102,25 @@ fetch("/public/data/annunci_gaming_img.json")
       });
     }
 
-
     // MOSTRO LE CARD
     function showCards(array) {
       cardsWrapper.innerHTML = "";
 
-      let orderedArray = [...array].sort((a, b) => Number(b.price) - Number(a.price));
+      let orderedArray = [...array].sort(
+        (a, b) => Number(b.price) - Number(a.price),
+      );
 
       orderedArray.forEach((annuncio) => {
-        let div = document.createElement('div');
+        let div = document.createElement("div");
 
         div.classList.add(
-          'col-8',
-          'col-md-3',
-          'd-flex',
-          'justify-content-center',
-          'my-3'
+          "col-8",
+          "col-md-3",
+          "d-flex",
+          "justify-content-center",
+          "my-3",
         );
 
-        div.setAttribute("data-aos", "fade-down");
 
         div.innerHTML = `
           <div class="card cardCustom">
@@ -147,7 +142,6 @@ fetch("/public/data/annunci_gaming_img.json")
       });
     }
 
-
     // SETTO IL PREZZO MASSIMO DEL RANGE
     function setInputPrice() {
       let prices = data.map((annuncio) => Number(annuncio.price));
@@ -161,30 +155,33 @@ fetch("/public/data/annunci_gaming_img.json")
       incrementNumber.innerHTML = maxPriceCeil;
     }
 
-
     // FILTRO PER CATEGORIA
     function filterByCategory(array) {
-      let checkedCategory = document.querySelector('input[name="categoryFilter"]:checked').value;
+      let checkedCategory = document.querySelector(
+        'input[name="categoryFilter"]:checked',
+      ).value;
 
-      if (checkedCategory == 'all') {
+      if (checkedCategory == "all") {
         return array;
       }
 
-      let filtered = array.filter((annuncio) => annuncio.category == checkedCategory);
+      let filtered = array.filter(
+        (annuncio) => annuncio.category == checkedCategory,
+      );
 
       return filtered;
     }
-
 
     // FILTRO PER PREZZO
     function filterByPrice(array) {
       let priceValue = Number(priceInput.value);
 
-      let filtered = array.filter((annuncio) => Number(annuncio.price) <= priceValue);
+      let filtered = array.filter(
+        (annuncio) => Number(annuncio.price) <= priceValue,
+      );
 
       return filtered;
     }
-
 
     // FILTRO PER PAROLA
     function filterByWord(array) {
@@ -197,7 +194,6 @@ fetch("/public/data/annunci_gaming_img.json")
       return filtered;
     }
 
-
     // FILTRO GLOBALE
     function globalFilter() {
       let filteredByCategory = filterByCategory(data);
@@ -207,33 +203,28 @@ fetch("/public/data/annunci_gaming_img.json")
       showCards(filteredByWord);
     }
 
-
     // AVVIO INIZIALE
     setCategoryFilter();
     setInputPrice();
     showCards(data);
 
-
     // EVENTI SUI RADIO BUTTON
-    let checkInputs = document.querySelectorAll('.form-check-input');
+    let checkInputs = document.querySelectorAll(".form-check-input");
 
     checkInputs.forEach((checkInput) => {
-      checkInput.addEventListener('click', () => {
+      checkInput.addEventListener("click", () => {
         globalFilter();
       });
     });
 
-
     // EVENTO SUL RANGE PREZZO
-    priceInput.addEventListener('input', () => {
+    priceInput.addEventListener("input", () => {
       incrementNumber.innerHTML = priceInput.value;
       globalFilter();
     });
 
-
     // EVENTO SULL'INPUT TEXT
-    wordInput.addEventListener('input', () => {
+    wordInput.addEventListener("input", () => {
       globalFilter();
     });
-
   });
