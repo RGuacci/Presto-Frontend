@@ -1,19 +1,19 @@
 # Presto Frontend
 
-Frontend web application developed as part of the Aulab Hackademy course.
+Frontend web application for a gaming e-commerce platform, developed during the Aulab Hackademy course.
 
 ## About the Project
 
 Presto is a responsive gaming product catalog focused on videogames, consoles, accessories, PC components and other gaming products.
 
-The project dynamically generates product cards from JSON data and provides an interactive filtering system that allows users to filter products by category, maximum price and name.
+The project uses JSON data to dynamically generate the product catalog and provides an interactive filtering system that allows users to filter products by category, maximum price and product name.
 
 The interface also includes a Dark/Light Mode with theme persistence using `localStorage`.
 
 ## Features
 
 - Responsive layout
-- Dynamic product catalog generated from JSON data
+- Dynamic product cards generated from JSON data
 - Product filtering by category
 - Product filtering by maximum price
 - Product search by name
@@ -23,7 +23,7 @@ The interface also includes a Dark/Light Mode with theme persistence using `loca
 - Dark/Light Mode
 - Theme persistence using `localStorage`
 - Responsive navigation bar
-- DOM manipulation
+- Interactive DOM manipulation
 
 ## Technologies
 
